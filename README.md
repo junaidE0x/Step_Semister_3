@@ -130,11 +130,39 @@
 
 ## Date: 10-10-2026
 **Today's Work:**
-- Learnt Data Structures and Algorithm
+- Introduction to Data Structures and Algorithm
 
 
 **Next Session Plan:**
-- DSA and Linear data structures
+- Sorting in Data Structures and Algorithm
+
+
+**Issues Faced:**
+- None
+
+---
+
+## Date: 31-10-2026
+**Today's Work:**
+- Learnt different sorting algorithms in Data Structures and Algorithm
+
+
+**Next Session Plan:**
+- Revision of Data Structures and Algorithm
+
+
+**Issues Faced:**
+- None
+
+---
+
+## Date: 14-11-2026
+**Today's Work:**
+- Revision of Data Structures and Algorithm
+
+
+**Next Session Plan:**
+- None
 
 
 **Issues Faced:**
